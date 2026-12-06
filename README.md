@@ -8,11 +8,19 @@ Built for the **CoinGecko × Superteam "Long Tail" Hackathon — AI Agents track
 
 ## Screenshots
 
-<!-- TODO before submission: replace with 2–4 real screenshots/GIFs of the dashboard and brief. -->
+All three are real captures from the 2026-12-05 08:58 UTC live cycle (40 pools, 1 WATCH / 39 FLAGGED), taken 2026-12-05 17:20 Beijing.
 
-1. `screenshots/1-board.png` — the scoreboard with verdicts (WATCH / TRACK / FLAGGED).
-2. `screenshots/2-detail.png` — one pool's factor breakdown and risk-gate result.
-3. `screenshots/3-brief.png` — the daily brief, including a rejected-by-the-gate section.
+![Scoreboard — 40 pools with verdicts](screenshots/1-board.png)
+
+*The scoreboard with verdicts (WATCH / TRACK / FLAGGED).*
+
+![SI detail — factor breakdown of the cycle's only WATCH](screenshots/2-detail.png)
+
+*One pool's factor breakdown and risk-gate result — SI (Super Inu), 72.6, the cycle's only WATCH; risk gate passed, top-10 holder share 18.6%.*
+
+![Daily brief — 2026-12-05](screenshots/3-brief.png)
+
+*The daily brief, including the watch list with factor breakdowns and the market pulse (SOL $57.61, −13.9% / 24h).*
 
 ## What it does
 

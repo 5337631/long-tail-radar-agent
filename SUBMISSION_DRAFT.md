@@ -28,7 +28,7 @@ Thousands of new Solana pools appear every day and no human can vet them all. Lo
 
 It is a research / monitoring / reporting agent, a category the track FAQ explicitly welcomes. It is read-only by design: it never connects a wallet, never signs, never trades, never moves funds. Data the API does not provide is recorded as unknown — never silently treated as safe.
 
-Reliability evidence: the agent has been running live cycles against the CoinGecko Analyst (Pro) API since 3 Dec 2026 (160 live decisions logged on day one alone, soak cycles continuing every 30 minutes), with zero sample data mixed into the live log — in the one case where live endpoints were unreachable during development, the agent fell back to bundled sample responses and stamped `mode: "sample"` on every artifact rather than dressing samples up as live.
+Reliability evidence: the agent has been running live cycles against the CoinGecko Analyst (Pro) API since 3 Dec 2026 (5,880 live decisions logged across 147 complete half-hourly cycles through 6 Dec 2026, 09:58 UTC — 5,897 lines in the log including one 17-row partial cycle — soak cycles continuing every 30 minutes), with zero sample data mixed into the live log — in the one case where live endpoints were unreachable during development, the agent fell back to bundled sample responses and stamped `mode: "sample"` on every artifact rather than dressing samples up as live.
 
 ### How CoinGecko API is used
 CoinGecko data is the core of the product and the agent's only market/onchain data source (Analyst plan, Pro API, key held only in an environment variable — never committed):
@@ -94,7 +94,7 @@ Solana 每天出现成千上万个新池，没人能逐个甄别。Long-Tail Rad
 
 这是研究/监控/报告型 Agent（赛道 FAQ 明示欢迎的类型）。设计上只读：不连钱包、不签名、不交易、不碰资金。API 没给的数据记为「未知」，绝不当作安全蒙混过去。
 
-可靠性证据：自 2026-12-03 起已用 CoinGecko Analyst（Pro）API 持续跑 live 周期（首日即落 160 条 live 决策，此后每 30 分钟一轮 soak），live 日志零样例混入——开发中唯一一次 live 端点不可达时，Agent 回退到内置样例数据并在所有产物上打 `mode: "sample"` 戳，没有拿样例冒充实时。
+可靠性证据：自 2026-12-03 起已用 CoinGecko Analyst（Pro）API 持续跑 live 周期（截至 12 月 6 日 09:58 UTC 共落 5,880 条 live 决策，共 147 轮完整半小时周期，日志共 5,897 行含一轮 17 行的部分周期，此后每 30 分钟一轮 soak），live 日志零样例混入——开发中唯一一次 live 端点不可达时，Agent 回退到内置样例数据并在所有产物上打 `mode: "sample"` 戳，没有拿样例冒充实时。
 
 ### CoinGecko API 的作用
 CoinGecko 数据是产品的核心，也是 Agent 唯一的市场/链上数据来源（Analyst 计划，Pro API，key 只存环境变量、从未进仓库）：
